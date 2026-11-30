@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO: Titulek a popis, které uvidí lidé na Googlu -->
+    <title>[Vaše hlavní činnost] [Město/Kraj] | [Název firmy nebo Vaše jméno]</title>
+    <meta name="description" content="Profesionální [vaše hlavní činnost] v lokalitě [město/kraj]. Nabízíme [služba 1], [služba 2] a [služba 3]. Nezávazná poptávka zdarma.">
+    <meta name="keywords" content="[klíčové slovo 1], [klíčové slovo 2], [klíčové slovo 3], [město]">
+    
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --text: #1f2937;
+            --bg-light: #f9fafb;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        header {
+            background: var(--primary);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        section {
+            padding: 50px 0;
+        }
+        .bg-light {
+            background: var(--bg-light);
+        }
+        h2 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: #111827;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            border: 1px solid #e5e7eb;
+        }
+        .form-box {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border: 1px solid #e5e7eb;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            font-size: 1rem;
+            box-sizing: border-box;
+        }
+        button {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 6px;
+            cursor: pointer;
+            width: 100%;
+        }
+        button:hover {
+            background: var(--primary-dark);
+        }
+        footer {
+            background: #111827;
+            color: #9ca3af;
+            text-align: center;
+            padding: 30px 0;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HLAVNÍ ÚVOD (Klíčová slova pro Google) -->
+    <header>
+        <div class="container">
+            <h1>[Vaše hlavní činnost – např. Instalatérské a topenářské práce] [Lokalita]</h1>
+            <p>[Krátký podnadpis – např. Rychlý a spolehlivý servis pro domácnosti i firmy. Férové ceny a záruka kvality.]</p>
+        </div>
+    </header>
+
+    <!-- NABÍZENÉ SLUŽBY -->
+    <section>
+        <div class="container">
+            <h2>Naše služby</h2>
+            <p>[Úvodní odstavec popisující vaše zkušenosti a proč si vybrat právě vás. Zahrňte přirozeně slova, která lidé hledají.]</p>
+            
+            <div class="services-grid">
+                <div class="card">
+                    <h3>[Služba 1 – např. Rozvody vody a odpadů]</h3>
+                    <p>[Stručný popis první služby, co přesně děláte a jaké problémy řešíte.]</p>
+                </div>
+                <div class="card">
+                    <h3>[Služba 2 – např. Montáž a výměna kotlů]</h3>
+                    <p>[Stručný popis druhé služby, co přesně děláte a jaké problémy řešíte.]</p>
+                </div>
+                <div class="card">
+                    <h3>[Služba 3 – např. Havarijní servis 24/7]</h3>
+                    <p>[Stručný popis třetí služby, co přesně děláte a jaké problémy řešíte.]</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- POPTÁVKOVÝ FORMULÁŘ -->
+    <section class="bg-light" id="poptavka">
+        <div class="container">
+            <h2>Nezávazná poptávka</h2>
+            <p>Napište nám, s čím potřebujete pomoci. Ozveme se vám co nejdříve zpět.</p>
+            
+            <div class="form-box">
+                <!-- ZDE VLOŽÍTE ODKAZ Z FORMSPREE -->
+                <form action="VLOZTE_SVUJ_ODKAZ_Z_FORMSPREE" method="POST">
+                    <!-- Předmět e-mailu, který vám přijde -->
+                    <input type="hidden" name="_subject" value="Nová poptávka z webu!">
+                    
+                    <div class="form-group">
+                        <label for="name">Vaše jméno a příjmení *</label>
+                        <input type="text" id="name" name="name" required placeholder="Jan Novák">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Váš e-mail *</label>
+                        <input type="email" id="email" name="email" required placeholder="jan.novak@email.cz">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Telefonní číslo *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="+420 777 000 000">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Popis poptávky *</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Popište prosím, co potřebujete..."></textarea>
+                    </div>
+                    
+                    <button type="submit">Odeslat nezávaznou poptávku</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- PATIČKA S KONTAKTY -->
+    <footer>
+        <div class="container">
+            <p><strong>[Název firmy / Jméno]</strong> | IČO: [Vaše IČO] | Tel: [Váš telefon] | Působnost: [Město/Kraj]</p>
+            <p>&copy; 2026 Všechna práva vyhrazena.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
